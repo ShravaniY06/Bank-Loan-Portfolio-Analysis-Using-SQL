@@ -94,7 +94,7 @@ Clone the repository:
 
 bash
 
-git clone https://github.com/TanmayM6695/Bank-Loan-Portfolio-Analysis-and-Risk-Modeling-Using-SQL.git
+git clone https://github.com/ShravaniY06/Bank-Loan-Portfolio-Analysis-and-Risk-Modeling-Using-SQL.git
 
 Import Data:
 
